@@ -1,7 +1,7 @@
 # 🚀 CI/CD con Docker Compose y GitHub Actions en AWS EC2
 
 Repositorio oficial para la práctica de despliegue continuo de una arquitectura web multicontenedor utilizando **Docker Compose**, **GitHub Actions (Self-Hosted Runner)** y una instancia **Amazon EC2** (AWS Academy Learner Lab / 2º DAW).
-
+ 
 ---
 
 ## 📐 Arquitectura del Sistema
