@@ -122,11 +122,14 @@ tar xzf ./actions-runner-linux-x64-2.320.0.tar.gz
 # Instalar e iniciar el ejecutor como servicio permanente de systemd
 sudo ./svc.sh install ubuntu
 sudo ./svc.sh start
-```
-#configurar el runner como servicio permanente
+
+# configurar el runner como servicio permanente
 sudo ./svc.sh install ubuntu
 sudo ./svc.sh start
 sudo ./svc.sh status
+
+```
+
 ---
 
 ## ⚙️ Uso de Docker Compose en Local / Servidor
